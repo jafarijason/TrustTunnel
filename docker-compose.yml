@@ -3,7 +3,7 @@ services:
     build:
       context: .
       target: trusttunnel-endpoint
-    image: trusttunnel-endpoint:local
+    image: gitea.root.sarava.dev/sarava-docker-images/trusttunnel-endpoint:1.3.2-rc.1
     container_name: trusttunnel-endpoint
     restart: unless-stopped
     ports:
